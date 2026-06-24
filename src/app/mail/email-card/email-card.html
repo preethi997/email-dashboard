@@ -1,0 +1,28 @@
+<div class="searchbox">
+
+  <i class="fa-solid fa-magnifying-glass"></i>
+
+  <input
+    type="text"
+    placeholder="Search"
+    (input)="search($event)">
+
+</div>
+<div class="email-card" *ngFor="let email of filteredEmails">
+
+  <div class="email-header">
+
+    <div class="left-section">
+      <img [src]="email.avatar" alt="user">
+
+      <div class="email-info">
+        <h3>{{ email.name }}</h3>
+        <p>{{ email.subject }}</p>
+      </div>
+    </div>
+
+    <small>{{ email.date }}</small>
+
+  </div>
+
+</div>

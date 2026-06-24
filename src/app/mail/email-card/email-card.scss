@@ -1,0 +1,63 @@
+.searchbox {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.searchbox i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.searchbox input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  background: white;
+}
+
+
+
+
+
+.email-card{
+     border: 1px solid #5b5b5f;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+   
+}
+
+.email-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.left-section{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.left-section img{
+   width:55px;
+   height:55px;
+   border-radius: 50%;
+   object-fit: cover;
+}
+.email-info h3{
+    margin: 0;
+    font-size: 18px;
+}
+.email-info p{
+    margin: 5px 0;
+}
+img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}

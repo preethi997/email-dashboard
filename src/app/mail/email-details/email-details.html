@@ -1,0 +1,52 @@
+<div class="email-detail">
+
+
+   <div class="profile">
+
+    <img src="images/user2.png" alt="Profile">
+
+    <div>
+        <h3>Sam Miller</h3>
+        <p>Portfolio Project</p>
+        <small>sammiller@gmail.com</small>
+    </div>
+
+</div>
+</div>
+<p><b>Today 8.45pm</b></p>
+<h2>Hi Mike</h2>
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita reprehenderit voluptas, quaerat doloribus distinctio minus. Nesciunt consequuntur omnis deleniti suscipit. Totam nam nulla, eaque hic architecto excepturi accusamus error harum!</p>
+<p>attachments</p>
+
+<p>📎 Attachments</p>
+<div class="attachments">
+
+  <img
+    *ngFor="let image of attachment"
+    [src]="image"
+    alt="attachment">
+   
+<div class="download">
+  <button (click)="download()">
+    Download 
+  </button>
+</div>
+</div>
+
+
+<!-- <input type="file" multiple (change)="onFileSelect($event)">
+
+<div class="images">
+
+  @for(image of selectedImages; track image) {
+    <img [src]="image" alt="attachment">
+
+      <a [href]="image" download>
+        <button type="button" class="buttoncss">Download</button>
+      </a>
+
+  }
+
+</div> -->
+
+

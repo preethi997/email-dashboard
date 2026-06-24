@@ -1,0 +1,154 @@
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #f4f5f7;
+  padding: 20px;
+}
+.count{
+  margin-left: auto;
+  background: #ff6b6b;
+  color: white;
+  padding:0px 12px;
+  min-width: 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.profile img{
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+
+}
+.profile h3 {
+  margin: 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.profile p {
+  margin: 5px 0;
+  color: #777;
+}
+
+.profile small {
+  color: #999;
+  margin:0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  color: #666;
+  cursor: pointer;
+}
+
+.active {
+  background: white;
+  font-weight: 600;
+}
+
+.badge {
+  margin-left: auto;
+  background: #ff6b6b;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.folder-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.folder-header button {
+  border: none;
+  background: #d9edf9;
+  color: #666;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.office {
+  color: #4c6ef5;
+}
+
+.personal {
+  color: #ff8787;
+}
+
+.freelance {
+  color: #ffd43b;
+}
+.folder-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+  color: #666;
+}
+
+
+.menu-item {
+  // display: flex;
+  // justify-content: space-between;
+  // align-items: center;
+  padding: 15px 20px;
+  position: relative;
+  background: #fff;
+}
+
+.menu-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #20c4ff;
+}
+
+.left-menus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.left-menus i {
+  color: #20c4ff;
+  font-size: 18px;
+}
+
+.left-menus span {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.count-badge {
+  background: #ff6b6b;
+  color: white;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
